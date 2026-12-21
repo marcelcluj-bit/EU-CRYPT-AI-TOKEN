@@ -51,6 +51,9 @@ Institutional tokenization of Real-World Assets (RWAs) and digital identity face
 
 ## Quick Start
 
+
+
+Expected output: JSON summary showing hybrid key ID, ledger chain validity, block count, blocked SBT transfer behavior, and post-transfer RWA state.5-Year Roadmap & TRL ProgressionHorizonMilestoneTarget TRLYear 1Consortium alignment, threat modeling, hybrid PQC spec, policy-as-code baselineTRL 2–3Year 2Real PQC integration (ML-KEM/ML-DSA), ZK circuit prototyping, AI telemetry datasetTRL 3–4Year 3Hardware acceleration (FPGA/GPU/HSM) benchmarks, formal verification & red-teamingTRL 4–5Year 4Multi-jurisdictional EU pilots (energy, finance/RWA, public attestations)TRL 6Year 5Standardization contributions (ETSI/ISO/CEN), audit sign-off, production readinessTRL 7For Investors, Grant Reviewers & Consortium PartnersGrant & Public-Private Fit: Structured around EU R&I priorities (PQC transition, privacy-enhancing technologies, verifiable digital wallets).Commercialization Pathways: Enterprise licensing/support for regulated issuers, compliance APIs, and audited pilot deployments—while keeping core protocol specs transparent.Due Diligence Package (Available on Request): 5-year work breakdown (WP1–WP7), FTE & budget model (€12.5M illustrative scope), risk register, and SWOT/Ishikawa governance artifacts.
 ```bash
 git clone [https://github.com/](https://github.com/)<YOUR_ORG_OR_USER>/eu-crypt-ai-token.git
 cd eu-crypt-ai-token
