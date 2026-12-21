@@ -1,5 +1,15 @@
 # EU-CRYPT-AI-TOKEN
 European Framework for Artificial Intelligence-Assisted Post-Quantum Cryptography and Regulated Tokenization of Assets and Digital Identity
+
+## The Human Story Behind Cryptography (From Paper & Enigma to AI & PQC)
+
+Every major leap in cryptography started with a simple human problem: **how to trust a message when someone else is listening.**
+
+- **World War I (Pencil, Paper & Couriers):** Officers encoded orders by hand with codebooks, radio operators tapped Morse under pressure, and couriers carried physical ciphers across trenches. A single tired mistake could break an entire mission.
+- **World War II (Machines Meet Human Error):** Electromechanical machines like *Enigma* transformed encryption, yet humans remained the decisive factor. Predictable operator habits, reused openings, and captured codebooks allowed codebreakers at Bletchley Park—and native *Code Talkers* in the Pacific—to prove that security fails wherever repetitive human handling introduces patterns.
+
+**EU-CRYPT-AI-TOKEN** carries that historical lesson into the next era. In a world of regulated digital assets, identity wallets (`eIDAS 2.0`), and the looming quantum horizon, **mathematics and automation should handle the repetitive cryptographic work**—hybrid post-quantum signatures, zero-knowledge compliance proofs, and continuous AI anomaly auditing—so that **humans stay focused on governance, ethics, and trust architecture** instead of carrying the burden of manual error.
+
 # EU-CRYPT-AI-TOKEN
 
 Research prototype for a 5-year European framework combining:
